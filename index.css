@@ -1,0 +1,58 @@
+body{
+    background-color: antiquewhite;
+    box-sizing: border-box;
+    background-image: url(https://i.redd.it/b3evfee0vb571.png);
+    background-size: 1600px;
+}
+
+.cont{
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.topo{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.meio{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 550px;
+    gap: 50px;
+    height: 600px;
+    width: 550px;
+    background-color: white;
+}
+
+.titulo{
+    margin-top:10px;
+}
+
+.sing_up{
+    background-color: rgb(9, 182, 9);
+    border-radius: 30px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+
+.sing_up:hover{
+    background-color: rgb(7, 100, 27);
+    border-radius: 30px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+
+input{
+    width: 400px;
+    height: 40px;
+    font-size: 20px;
+}
